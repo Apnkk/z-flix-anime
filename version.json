@@ -1,8 +1,8 @@
 {
-    "version": "6.0.129",
-    "sha512": "46a8649287635f6c39fa9dc236a6a3aaca061216d3b14b87b4053ef121c81325634461b77aeb89392414977a310117a793401b2d23826334df711e059cbf9759",
-    "downloadUrl": "https://github.com/Apnkk/z-flix-anime/releases/download/v6.0.129/Z-Animes_6.0.129_x64-setup.exe",
+    "version": "6.0.130",
+    "sha512": "2d060776445bc83360f13981f8e36bb855cd9ac7928894cf58d54fc5e7351a7d1e7229c04bdf67ef43d0b0c8e82c808ca50a3833de9c7c3508487f50c8ac586a",
+    "downloadUrl": "https://github.com/Apnkk/z-flix-anime/releases/download/v6.0.130/Z-Animes_6.0.130_x64-setup.exe",
     "mandatory": false,
     "date": "2026-12-29",
-    "changes": "Correctif : envoi du jeton admin sur les requêtes catalogue TMDB sous maintenance (retour de la bannière hero et des rangées Tendances / Top 10)."
+    "changes": "Réduction des requêtes catalogue au démarrage (cache, déduplication, chargement différé des sagas) pour éviter la limite de requêtes."
 }
